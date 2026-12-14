@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap');
+:root{color-scheme:dark;--bg:#08080d;--panel:rgba(17,17,27,.88);--line:rgba(255,255,255,.1);--muted:#9b9bad;--pink:#ff356d;--purple:#9b5cff}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#fff;font-family:'DM Sans',sans-serif;min-height:100vh;padding-bottom:95px}.wallpaper{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;z-index:0;pointer-events:none;filter:none}.shade{position:fixed;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(7,7,12,.72),rgba(7,7,12,.91) 55%,#08080d)}header{position:sticky;z-index:5;height:68px;padding:0 max(20px,calc((100vw - 1000px)/2));display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:rgba(8,8,13,.55);backdrop-filter:blur(14px);position:sticky;top:0;z-index:5}.brand{font-family:Orbitron,sans-serif;font-weight:800;letter-spacing:1px;color:#fff;text-decoration:none}.brand span,h1 span{color:var(--pink)}.live{font-size:10px;color:#83f5b4;letter-spacing:1px}.live:first-letter{color:#83f5b4}main{position:relative;z-index:2;max-width:1000px;margin:auto;padding:8px 18px 24px}.page{display:none;animation:fade .25s ease}.page.active{display:block}@keyframes fade{from{opacity:.5;transform:translateY(5px)}to{opacity:1;transform:none}}.hero{text-align:center;padding:12px 10px 36px}.eyebrow{font-size:10px;letter-spacing:2.4px;color:var(--pink);font-weight:800;margin:0 0 9px}.hero h1,.page-title h1{font:800 clamp(32px,8vw,62px) Orbitron,sans-serif;margin:0;letter-spacing:1px}.sub{color:#b4b4c4;font-size:14px;line-height:1.6}.links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:22px}.primary,.outline{border:0;border-radius:10px;padding:12px 17px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;color:white;font-size:13px}.primary{background:linear-gradient(110deg,var(--pink),#a64dff);box-shadow:0 7px 25px #ff356d33}.outline{border:1px solid #ffffff35;background:#ffffff0b}.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px;margin:16px 0;backdrop-filter:blur(16px);box-shadow:0 15px 50px #0004}.section-head{display:flex;align-items:center;justify-content:space-between}.section-head h2{margin:0 0 14px;font-size:21px}.tag{font-size:9px;letter-spacing:1px;border:1px solid #ff356d66;color:#ff7c9e;padding:6px 9px;border-radius:30px}.feature-video{width:100%;max-height:480px;object-fit:contain;background:#000;border-radius:12px}.hint{font-size:11px;color:var(--muted);line-height:1.5}.music-panel{display:flex;align-items:center;gap:16px}.music-art{width:70px;height:70px;border-radius:15px;display:grid;place-items:center;font-size:34px;background:linear-gradient(135deg,#ff356d,#793cff);flex-shrink:0}.music-info h3{margin:0 0 3px;font-size:20px}.music-info p:not(.eyebrow){margin:0 0 10px;color:var(--muted);font-size:12px}.music-controls{display:flex;align-items:center;gap:12px}.music-controls span{font-size:11px;color:var(--muted)}.small{padding:9px 13px;font-size:11px}.page-title{text-align:center;padding:34px 0 22px}.page-title h1{font-size:clamp(27px,6vw,43px)}.shop-tools{display:flex;gap:10px;margin:10px 0 18px}.shop-tools input,.shop-tools select,.url-row input{min-width:0;background:#11111b;border:1px solid var(--line);border-radius:10px;color:white;padding:12px;font:inherit}.shop-tools input{flex:1}.shop-tools select{width:135px}.product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.product{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:14px;min-width:0}.product-id{font:700 14px Orbitron,sans-serif;letter-spacing:.3px;overflow-wrap:anywhere}.product-bottom{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:13px}.price{font-weight:800;color:#fff}.status{font-size:9px;font-weight:800;letter-spacing:.6px;border-radius:30px;padding:5px 8px}.available{background:#123c2b;color:#75f0b1}.sold{background:#49202b;color:#ff829c}.buy{width:100%;margin-top:11px;padding:9px;border:0;border-radius:8px;background:#173d31;color:#8df5bc;font-weight:800;cursor:pointer}.buy:disabled{background:#29232a;color:#888;cursor:not-allowed}.downloader label{display:block;font-size:13px;font-weight:700;margin-bottom:9px}.url-row{display:flex;gap:8px}.url-row input{flex:1;width:100%}.result-box{margin-top:16px;padding:14px;border:1px solid var(--line);border-radius:12px;background:#ffffff08}.download-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.bottom-nav{position:fixed;z-index:8;bottom:0;left:0;right:0;padding:10px 20px calc(10px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:min(13vw,100px);background:rgba(10,10,16,.94);border-top:1px solid var(--line);backdrop-filter:blur(18px)}.nav-item{background:none;border:0;color:#88889b;display:flex;flex-direction:column;align-items:center;gap:3px;min-width:55px;font-size:10px;cursor:pointer}.nav-item b{font-size:21px;font-weight:500}.nav-item.active{color:#ff5c86}.nav-item.active b{filter:drop-shadow(0 0 7px #ff356d)}@media(min-width:700px){.product-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.hero{padding-top:28px}.panel{padding:22px}}@media(max-width:380px){.product-grid{grid-template-columns:1fr}.url-row{flex-direction:column}.url-row button{width:100%}}
+/* One-tap theme switch */
+.header-right{display:flex;align-items:center;gap:14px}
+.theme-toggle{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:inherit;font-size:20px;display:grid;place-items:center;cursor:pointer}
+body,.panel,.product,header,.bottom-nav,.shop-tools input,.shop-tools select,.url-row input{transition:background-color .22s ease,color .22s ease,border-color .22s ease}
+body.light-theme{color-scheme:light;--bg:#fff;--panel:#fff;--line:rgba(20,20,30,.13);--muted:#696979;background:#fff;color:#15151c}
+body.light-theme .wallpaper,body.light-theme .shade{display:none}
+body.light-theme header{background:rgba(255,255,255,.94);border-color:var(--line)}
+body.light-theme .brand{color:#15151c}
+body.light-theme .live{color:#16834c}
+body.light-theme .sub{color:#626271}
+body.light-theme .panel,body.light-theme .product{background:#fff;border-color:var(--line);box-shadow:0 10px 30px rgba(20,20,40,.07)}
+body.light-theme .outline{color:#252532;border-color:#d8d8e0;background:#fff}
+body.light-theme .shop-tools input,body.light-theme .shop-tools select,body.light-theme .url-row input{background:#fff;color:#171720;border-color:#d7d7e0}
+body.light-theme .price{color:#171720}
+body.light-theme .bottom-nav{background:rgba(255,255,255,.96);border-color:#dedee5}
+body.light-theme .nav-item{color:#777783}
+body.light-theme .nav-item.active{color:#e52d63}
+body.light-theme .theme-toggle{background:#fff;color:#171720;border-color:#d8d8e0}
+body.light-theme .result-box{background:#f7f7fa;border-color:#dedee5}
+body.light-theme .music-info p:not(.eyebrow),body.light-theme .music-controls span{color:#696979}
+
+/* Theme text and uploaded still-image background */
+body:not(.light-theme){color:#fff}
+body:not(.light-theme) :is(.eyebrow,.section-head h2,.page-title h1,.hero h1,.sub,.hint,.music-info h3,.tag,.product-id,.price,.downloader label,.brand,.live){color:#fff}
+body.light-theme{color:#111!important}
+body.light-theme :is(h1,h2,h3,p,label,span,strong,b,.eyebrow,.section-head h2,.page-title h1,.hero h1,.sub,.hint,.music-info h3,.tag,.product-id,.price,.downloader label,.brand){color:#111}
+body.light-theme .hero .eyebrow,body.light-theme .page-title .eyebrow{color:#111}
+body.light-theme .brand span,body.light-theme h1 span{color:#111}
+body.light-theme .live{color:#111}
+body.light-theme .nav-item.active{color:#111}
+body.light-theme .tag{border-color:#777;color:#111}
+body.light-theme .status.available{color:#75f0b1}
+body.light-theme .status.sold{color:#ff829c}
+body.light-theme .buy{color:#8df5bc}
+body.light-theme .primary{color:#fff}
+body:not(.light-theme) .wallpaper{display:block}
+body.light-theme .wallpaper,body.light-theme .shade{display:none}
+body:not(.light-theme) .brand span,body:not(.light-theme) h1 span{color:#fff}
+body:not(.light-theme) .nav-item,body:not(.light-theme) .nav-item.active{color:#fff}
+
+/* Preserve the uploaded background photo exactly as supplied. */
+body:not(.light-theme) .wallpaper{filter:none;opacity:1}
+body:not(.light-theme) .shade{display:none;background:transparent}
+
+/* Neutralize the pink-purple accent surfaces site-wide: keep the page/background visible. */
+.primary,
+.music-art {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: 1px solid currentColor !important;
+}
+.primary { color: inherit; }
+body:not(.light-theme) .primary,
+body:not(.light-theme) .music-art { color: #fff; }
+body.light-theme .primary,
+body.light-theme .music-art { color: #111; }
+.tag { border-color: currentColor; color: inherit; }
+.nav-item.active { color: inherit; }
+.nav-item.active b { filter: none; }
+
+/* Make every stock/ID product card transparent so the wallpaper remains visible. */
+.product,
+body.light-theme .product {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+/* Status dan tombol pembelian: latar transparan, teks putih di semua tema. */
+.status.available,
+.status.sold,
+.buy,
+.buy:disabled {
+  background: transparent !important;
+  color: #fff !important;
+  border: 1px solid transparent !important;
+  box-shadow: none !important;
+}
+
+/* Ayat dan pengingat di bawah pemutar musik pada halaman Home. */
+.quotes-section{
+  margin:22px 0 28px;
+  padding:8px 4px 4px;
+  text-align:center;
+}
+.quotes-heading{
+  color:inherit !important;
+  font-size:11px;
+  margin:0 0 14px;
+}
+.quote-item{
+  padding:18px 14px;
+  margin:12px 0;
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:15px;
+  background:rgba(10,10,16,.24);
+  backdrop-filter:blur(5px);
+}
+.quote-arabic{
+  font-family:'Noto Naskh Arabic',serif;
+  font-size:clamp(23px,5vw,30px);
+  line-height:1.9;
+  margin:0 0 9px;
+  color:#fff;
+}
+.quote-translation{
+  font-size:15px;
+  line-height:1.65;
+  font-weight:600;
+  margin:0 auto 7px;
+  max-width:720px;
+  color:#fff;
+}
+.quote-source{
+  font-size:12px;
+  letter-spacing:.3px;
+  margin:0;
+  color:rgba(255,255,255,.8);
+}
+body.light-theme .quote-item{
+  background:rgba(255,255,255,.42);
+  border-color:rgba(20,20,30,.18);
+  backdrop-filter:none;
+}
+body.light-theme .quote-arabic,
+body.light-theme .quote-translation,
+body.light-theme .quote-source{
+  color:#111 !important;
+}
+@media(min-width:700px){
+  .quotes-section{margin-top:28px}
+  .quote-item{padding:22px 24px}
+}
+
+
+/* Samakan seluruh kartu/kotak dengan efek kaca blur pada kartu kutipan. */
+.panel,
+.product,
+.result-box,
+.quote-item,
+.shop-tools input,
+.shop-tools select,
+.url-row input {
+  background: rgba(10,10,16,.24) !important;
+  border: 1px solid rgba(255,255,255,.18) !important;
+  backdrop-filter: blur(5px) !important;
+  -webkit-backdrop-filter: blur(5px) !important;
+  box-shadow: none !important;
+}
+body.light-theme .panel,
+body.light-theme .product,
+body.light-theme .result-box,
+body.light-theme .quote-item,
+body.light-theme .shop-tools input,
+body.light-theme .shop-tools select,
+body.light-theme .url-row input {
+  background: rgba(255,255,255,.42) !important;
+  border-color: rgba(20,20,30,.18) !important;
+  backdrop-filter: blur(5px) !important;
+  -webkit-backdrop-filter: blur(5px) !important;
+  box-shadow: none !important;
+}
+.top-tiktok {
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 8px 13px;
+  background: transparent;
+  color: inherit;
+  font: 700 12px 'DM Sans',sans-serif;
+  cursor: pointer;
+}
+body:not(.light-theme) .top-tiktok { color:#fff; }
+body.light-theme .top-tiktok { color:#111; }
+
+
+/* EPEP nickname generator */
+@font-face{
+ font-family:"Teuton Normal";
+ src:url("https://db.onlinewebfonts.com/t/dfa4f2f0bc0cc7f04e911f2d6f0d8222.woff2") format("woff2");
+ font-display:swap;
+}
+.epep-panel>label,.epep-options label{display:block;font-size:13px;font-weight:800;margin:0 0 8px}
+.epep-input,.epep-options select{
+ width:100%;min-width:0;padding:13px 14px;border-radius:10px;
+ border:1px solid rgba(255,255,255,.22);background:rgba(10,10,16,.35);
+ color:#fff;font:inherit;outline:none;
+}
+.epep-input:focus,.epep-options select:focus{border-color:#e6bd55}
+.epep-options{margin-top:14px}
+.epep-options select{max-width:180px}
+.epep-preview-wrap{width:100%;max-width:430px;margin:14px auto 0;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.18);background:#080a10}
+#epepCanvas{display:block;width:100%;height:auto}
+.epep-actions{display:flex;justify-content:center;margin-top:14px}
+.epep-actions .primary{border-color:#d7ad4a!important;color:#fff4c7!important}
+body.light-theme .epep-input,body.light-theme .epep-options select{background:rgba(255,255,255,.7);color:#111;border-color:rgba(20,20,30,.2)}
+body.light-theme .epep-panel>label,body.light-theme .epep-options label{color:#111}
+@media(max-width:480px){.bottom-nav{gap:5vw;padding-left:7px;padding-right:7px}.nav-item{min-width:48px}.nav-item b{font-size:19px}}
+
+/* Tools hub: navigation only; existing tool interfaces remain unchanged. */
+.tools-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:760px;margin:10px auto 30px}.tools-card{min-height:178px;text-align:left;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--panel);color:#fff;display:flex;flex-direction:column;align-items:flex-start;gap:9px;cursor:pointer;box-shadow:0 12px 35px #0003}.tools-card:active{transform:scale(.98)}.tools-icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:transparent;font-size:22px}.tools-card strong{font-size:15px}.tools-card small{font-size:11px;color:var(--muted);line-height:1.5}.tools-arrow{margin-top:auto;font-size:11px;font-weight:800;color:var(--pink)}body.light-theme .tools-card{color:#111}@media(max-width:480px){.tools-grid{grid-template-columns:1fr}.tools-card{min-height:145px}}
+
+/* EPEP manual horizontal nickname positioning */
+.epep-adjust{margin-top:16px;padding:13px;border:1px solid rgba(255,255,255,.16);border-radius:12px;background:rgba(0,0,0,.16)}
+.epep-adjust>label{display:block;font-size:13px;font-weight:800;margin-bottom:10px}
+#epepHorizontal,#epepVertical{display:block;width:100%;accent-color:#ffffff;cursor:pointer}
+.epep-vertical-label{display:block;font-size:13px;font-weight:800;margin:14px 0 10px}
+.epep-adjust-scale{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:5px;font-size:11px;color:var(--muted)}
+.epep-adjust-scale output{font-weight:800;color:var(--text,#fff)}
+.epep-reset{margin-top:10px;padding:8px 12px;border:1px solid rgba(255,255,255,.22);border-radius:8px;background:transparent;color:inherit;font:inherit;font-size:12px;cursor:pointer}
+body.light-theme .epep-adjust{background:rgba(255,255,255,.35);border-color:rgba(20,20,30,.16)}
+
+/* Free Fire top-up */
+.topup-brand{display:flex;align-items:center;gap:14px;margin-bottom:14px;padding:12px!important}
+.topup-brand img{width:150px;height:64px;object-fit:contain;object-position:center;border-radius:8px;background:#000;display:block;flex:0 0 150px;max-width:48%}
+.topup-brand strong{display:block;font-size:16px;letter-spacing:1px}.topup-brand small{display:block;color:var(--muted);font-size:11px;margin-top:4px}
+.topup-panel label{display:block;font-size:13px;font-weight:800;margin:13px 0 7px}
+.topup-input{width:100%;padding:13px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.22);background:rgba(10,10,16,.55);color:#fff;font:inherit;outline:none}
+.topup-input option{background:#10121c;color:#fff}
+.topup-selected{margin:14px 0;padding:13px;border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.035);font-weight:800;line-height:1.6;white-space:pre-line}
+.topup-pay{width:100%;margin-top:8px}
+.topup-payment{margin-top:16px;text-align:center}.topup-payment h2{font-size:20px;margin:4px 0 10px}
+.qris-image{display:block;width:min(100%,360px);height:auto;margin:14px auto;border-radius:12px;background:#fff;border:6px solid #fff}
+.topup-status{font-weight:800;color:#54d995;line-height:1.5}
+.topup-admin{margin-top:16px;text-align:center}.topup-admin h3{margin:0 0 6px}.topup-admin p{margin:0 0 8px;color:var(--muted)}.topup-admin a{color:#53aaff;font-weight:900}
+body.light-theme .topup-input{background:rgba(255,255,255,.8);color:#111;border-color:rgba(20,20,30,.2)}
+body.light-theme .topup-input option{background:#fff;color:#111}
+[hidden]{display:none!important}
+
+/* Free Fire nominal grid: compact 3-column layout like the reference */
+.topup-nominal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:8px 0 12px}
+.topup-nominal{min-width:0;min-height:68px;padding:10px 5px;border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.035);color:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font:inherit;cursor:pointer;transition:border-color .15s,background .15s,transform .15s}
+.topup-nominal:active{transform:scale(.98)}
+.topup-nominal .nominal-gem{font-size:15px;line-height:1.1}
+.topup-nominal .nominal-name{font-size:14px;font-weight:800;line-height:1.2;text-align:center;overflow-wrap:anywhere}
+.topup-nominal small{font-size:10px;color:var(--muted);font-weight:700}
+.topup-nominal.active{border-color:rgba(255,255,255,.48);background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.topup-native-select{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+body.light-theme .topup-nominal{background:#fff;border-color:var(--line);color:#15151c}
+body.light-theme .topup-nominal.active{background:#f3f3f6;border-color:#888}
+@media(max-width:360px){.topup-nominal-grid{gap:7px}.topup-nominal{min-height:62px}.topup-nominal .nominal-name{font-size:12px}.topup-nominal small{font-size:9px}}

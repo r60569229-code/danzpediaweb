@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#08080d"><title>BOS DANZ13</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<img class="wallpaper" src="/media/background.jpg" alt="Background hitam putih BOS DANZ13"><div class="shade"></div>
+<header><a class="brand" href="#home">BOS <span>DANZ13</span></a><div class="header-right"><button id="tiktokShortcut" class="top-tiktok" type="button" aria-label="Buka Tools">Tools</button><span class="live">● ONLINE</span><button id="themeToggle" class="theme-toggle" type="button" aria-label="Ganti tampilan" title="Ganti tampilan">☀</button></div></header>
+<main>
+<section id="home" class="page active">
+ <div class="hero"><p class="eyebrow">WELCOME TO</p><h1>BOS <span>DANZ13</span></h1><p class="sub">Official website • Music • Shop • TikTok tools</p>
+ <div class="links"><a class="primary" href="https://whatsapp.com/channel/0029VbC8sS5Bvvsc82YhAf0A" target="_blank" rel="noopener">SALURAN BOS DANZ13</a><a class="outline" href="https://wa.me/6283140364721" target="_blank" rel="noopener">WHATSAPP BOS DANZ13</a></div></div>
+ <article class="panel video-panel"><div class="section-head"><div><p class="eyebrow">FEATURED VIDEO</p><h2>🎥</h2></div><span class="tag">AUTO PLAY</span></div><video id="featureVideo" class="feature-video" autoplay muted loop playsinline preload="auto"><source src="/media/feature.mp4" type="video/mp4"></video></article>
+ <article class="panel music-panel"><div class="music-art">♫</div><div class="music-info"><p class="eyebrow">NOW PLAYING</p><h3>♪♪♪</h3><p>Music • BOS DANZ13</p><div class="music-controls"><button id="musicToggle" class="primary small">▶ Putar musik</button><span id="musicState">Siap diputar</span></div></div><audio id="music" src="/media/music.mp3" preload="metadata" loop></audio></article>
+ <section class="quotes-section" aria-label="Kata-kata pengingat">
+  <p class="eyebrow quotes-heading">PENGINGAT HARI INI</p>
+  <article class="quote-item">
+   <p class="quote-arabic" lang="ar" dir="rtl">وَلَا يَحْزُنكَ قَوْلُهُمْ</p>
+   <p class="quote-translation">“Dan janganlah engkau sedih oleh perkataan mereka”</p>
+   <p class="quote-source">(QS. Yunus: 65)</p>
+  </article>
+  <article class="quote-item">
+   <p class="quote-arabic" lang="ar" dir="rtl">وَاصْبِرْ عَلَىٰ مَا يَقُولُونَ</p>
+   <p class="quote-translation">“Dan bersabarlah terhadap apa yang mereka ucapkan”</p>
+   <p class="quote-source">(QS. Al-Muzzammil: 10)</p>
+  </article>
+  <article class="quote-item">
+   <p class="quote-arabic" lang="ar" dir="rtl">إِنْ أَحْسَنتُمْ أَحْسَنتُمْ لِأَنفُسِكُمْ وَإِنْ أَسَأْتُمْ فَلَهَا</p>
+   <p class="quote-translation">“Jika kamu berbuat baik, (berarti) kamu berbuat baik untuk dirimu sendiri. Dan, jika kamu berbuat jahat, maka (kerugian kejahatan) itu untuk dirimu sendiri.”</p>
+   <p class="quote-source">(QS. Al-Isra’: 7)</p>
+  </article>
+ </section>
+</section>
+<section id="shop" class="page"><div class="page-title"><p class="eyebrow">OFFICIAL STORE</p><h1>SHOP <span>BOS DANZ13</span></h1><p class="sub">Pilih item yang tersedia, lalu pesan langsung via WhatsApp.</p></div><div class="shop-tools"><input id="search" placeholder="Cari ID produk..." inputmode="numeric"><select id="filter"><option value="all">Semua item</option><option value="available">Tersedia</option><option value="sold">Sold</option></select></div><div id="productGrid" class="product-grid"></div><p id="count" class="hint"></p></section>
+<section id="topup" class="page">
+ <div class="page-title"><p class="eyebrow">BOS DANZ13 OFFICIAL STORE</p><h1><span>FREE FIRE</span> TOP UP</h1><p class="sub">Pilih diamond atau membership, masukkan ID Free Fire, lalu lanjutkan pembayaran QRIS.</p></div>
+ <article class="panel topup-brand"><img src="/media/freefire-logo.jpg" alt="Logo Free Fire"><div><strong>TOP UP FREE FIRE</strong><small>Diamond & Membership • BOS DANZ13</small></div></article>
+ <article class="panel topup-panel">
+  <label for="ffPlayerId">ID Free Fire</label><input id="ffPlayerId" class="topup-input" inputmode="numeric" autocomplete="off" placeholder="Masukkan ID pemain Free Fire">
+  <label>Pilih nominal top up</label><div id="ffNominalGrid" class="topup-nominal-grid" role="group" aria-label="Pilihan nominal top up"></div><select id="ffNominal" class="topup-input topup-native-select" aria-hidden="true" tabindex="-1"><option value="">-- Pilih diamond / membership --</option></select>
+  <div id="ffSelected" class="topup-selected" aria-live="polite">Pilih nominal untuk melihat harga.</div>
+  <button id="ffPay" class="primary topup-pay" type="button">Lanjutkan ke Pembayaran QRIS</button>
+  <p class="hint">Pastikan ID Free Fire dan nominal sudah benar sebelum membayar.</p>
+ </article>
+ <article id="ffPayment" class="panel topup-payment" hidden>
+  <h2>Scan QRIS untuk membayar</h2><div id="ffOrderSummary" class="topup-selected"></div>
+  <img class="qris-image" src="/media/qris-danz.jpg" alt="QRIS pembayaran BOS DANZ13">
+  <p class="hint">Scan QRIS di atas menggunakan aplikasi pembayaran. Periksa nominal pada aplikasi sebelum konfirmasi transfer.</p>
+  <button id="ffTransferred" class="primary topup-pay" type="button">Saya Sudah Transfer</button>
+  <p id="ffPaymentStatus" class="topup-status" aria-live="polite"></p>
+ </article>
+ <article class="panel topup-admin"><h3>Diamond belum masuk?</h3><p>Hubungi Admin BOS DANZ13</p><a href="https://wa.me/6283140364721" target="_blank" rel="noopener">WhatsApp Admin: 6283140364721</a></article>
+</section>
+<section id="tools" class="page">
+ <div class="page-title"><p class="eyebrow">UTILITY CENTER</p><h1>BOS <span>TOOLS</span></h1><p class="sub">Pilih tools yang ingin kamu gunakan.</p></div>
+ <div class="tools-grid">
+  <button class="tools-card" type="button" data-open-page="topup"><span class="tools-icon">💎</span><strong>Top Up Free Fire</strong><small>Beli diamond dan membership</small><span class="tools-arrow">Buka →</span></button>
+  <button class="tools-card" type="button" data-open-page="tiktok"><span class="tools-icon">♫</span><strong>TikTok Download Video</strong><small>Download video TikTok MP4</small><span class="tools-arrow">Buka →</span></button>
+  <button class="tools-card" type="button" data-open-page="epep"><span class="tools-icon">✦</span><strong>EPEP Mentahan</strong><small>Buat nickname di gambar lobby Free Fire</small><span class="tools-arrow">Buka →</span></button>
+ </div>
+</section>
+<section id="epep" class="page">
+ <div class="page-title"><p class="eyebrow">FREE FIRE TOOLS</p><h1>EPEP <span>NICKNAME</span></h1><p class="sub">Ketik nickname dan lihat langsung di kotak kuning lobby.</p></div>
+ <article class="panel epep-panel">
+  <label for="epepName">Nickname kamu</label>
+  <input id="epepName" class="epep-input" maxlength="22" placeholder="Contoh: BOS DANZ13" autocomplete="off">
+  <div class="epep-options"><label for="epepLobby">Pilih lobby</label><select id="epepLobby"><option value="1">Lobby 1</option><option value="2">Lobby 2</option><option value="3">Lobby 3</option><option value="4">Lobby 4</option><option value="5">Lobby 5</option><option value="6">Lobby 6</option><option value="7">Lobby 7</option><option value="8">Lobby 8</option><option value="9">Lobby 9</option><option value="10">Lobby 10</option><option value="11">Lobby 11</option><option value="12">Lobby 12</option><option value="13">Lobby 13</option><option value="14">Lobby 14</option><option value="15">Lobby 15</option><option value="16">Lobby 16</option><option value="17">Lobby 17</option><option value="18">Lobby 18</option><option value="19">Lobby 19</option><option value="20">Lobby 20</option><option value="21">Lobby 21</option><option value="22">Lobby 22</option><option value="23">Lobby 23</option></select></div>
+
+  <p class="hint">Preview otomatis mengikuti nama yang kamu ketik. Maksimal 22 karakter.</p>
+  <div class="epep-preview-wrap"><canvas id="epepCanvas" width="864" height="1536" aria-label="Preview nickname di lobby EPEP"></canvas></div>
+  <div class="epep-adjust">
+   <label for="epepHorizontal">Atur posisi nama (kiri ↔ kanan)</label>
+   <input id="epepHorizontal" type="range" min="-100" max="100" step="1" value="0" aria-label="Geser posisi nickname ke kiri atau kanan">
+   <div class="epep-adjust-scale"><span>← Kiri</span><output id="epepHorizontalValue">Tengah</output><span>Kanan →</span></div>
+   <label for="epepVertical" class="epep-vertical-label">Atur posisi nama (atas ↕ bawah)</label>
+   <input id="epepVertical" type="range" min="-100" max="100" step="1" value="0" aria-label="Geser posisi nickname ke atas atau ke bawah">
+   <div class="epep-adjust-scale"><span>↑ Atas</span><output id="epepVerticalValue">Tengah</output><span>Bawah ↓</span></div>
+   <button id="epepResetPosition" class="secondary epep-reset" type="button">Reset posisi</button>
+  </div>
+  <div class="epep-actions"><button id="epepDownload" class="primary" type="button">⬇ Download Foto PNG</button></div>
+  <p id="epepHint" class="hint" aria-live="polite">Hasil gambar bisa disimpan ke perangkat kamu.</p>
+ </article>
+</section>
+<section id="tiktok" class="page"><div class="page-title"><p class="eyebrow">VIDEO DOWNLOADER</p><h1>TIKTOK <span>DOWNLOADER</span></h1><p class="sub">Tempel link TikTok untuk download video MP4 tanpa watermark.</p></div><article class="panel downloader"><label for="tiktokUrl">Link video TikTok</label><div class="url-row"><input id="tiktokUrl" placeholder="https://www.tiktok.com/@user/video/..." autocomplete="url"><button id="fetchBtn" class="primary">Proses</button></div><p class="hint">Gunakan hanya konten yang kamu miliki atau punya izin untuk mengunduh.</p><div id="downloadResult"></div></article></section>
+</main>
+<nav class="bottom-nav"><button class="nav-item active" data-page="home"><b>⌂</b><span>Home</span></button><button class="nav-item" data-page="shop"><b>▣</b><span>Shop</span></button><button class="nav-item" data-page="topup"><b>💎</b><span>Top Up</span></button><button class="nav-item" data-page="tools"><b>⚒</b><span>Tools</span></button></nav>
+<script src="/app.js"></script></body></html>
